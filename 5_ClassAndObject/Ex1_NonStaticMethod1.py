@@ -17,7 +17,7 @@ class Demo1:
     def m2(self):
         print("running method m2")
 
-#to call method of class
+#to call non-static method of class
 #1: create object of class
     # objectName=className()
 #2: method call
