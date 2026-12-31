@@ -18,7 +18,6 @@ class Sample2:
     def m2():
         print(num1/num2)
 
-
 f1()
 f2()
 
